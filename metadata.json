@@ -1,0 +1,6 @@
+{
+  "name": "BizIntel Multi-Agent Studio",
+  "description": "Studio riset pasar dan penyusunan laporan bisnis profesional berbasis alur kerja 4 Agen AI spesialis secara berurutan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
